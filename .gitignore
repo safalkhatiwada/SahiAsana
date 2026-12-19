@@ -31,3 +31,6 @@ checkpoints/
 # Local reference files (not pushed to GitHub)
 Code Resources/
 LaTeX/
+
+
+#Will commit this file to GitHub, but not the files listed above.
