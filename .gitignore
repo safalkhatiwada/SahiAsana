@@ -1,0 +1,33 @@
+# Dataset
+Datasets/
+
+# Large archives
+*.zip
+
+# Python temporary files
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated files
+features/
+models/
+results/
+
+# System files
+.DS_Store
+
+# Pipeline outputs & checkpoints
+artifacts/
+checkpoints/
+*.npy
+*.keras
+*.h5
+
+# Local reference files (not pushed to GitHub)
+Code Resources/
+LaTeX/
