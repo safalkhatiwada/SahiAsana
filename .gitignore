@@ -35,3 +35,6 @@ LaTeX/
 
 #Will commit this file to GitHub, but not the files listed above.
 venv/
+
+.venv310/
+.venv/
