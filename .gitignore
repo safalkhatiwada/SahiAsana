@@ -38,3 +38,6 @@ venv/
 
 .venv310/
 .venv/
+.venv*/
+Processed Sequences/
+Codes/finetune_results*/
