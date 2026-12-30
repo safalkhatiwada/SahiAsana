@@ -41,3 +41,5 @@ venv/
 .venv*/
 Processed Sequences/
 Codes/finetune_results*/
+
+venv310_before.txt
