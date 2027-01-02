@@ -35,3 +35,11 @@ LaTeX/
 
 #Will commit this file to GitHub, but not the files listed above.
 venv/
+
+.venv310/
+.venv/
+.venv*/
+Processed Sequences/
+Codes/finetune_results*/
+
+venv310_before.txt
